@@ -1,21 +1,8 @@
-# Portfolio Website
-Template for new and improved portfolio
+# Edwin Jaquez: Portfolio
 
-- This site showcases
-    - Education
-        - Web Development
-        - STEAM
-        - Typing
-        - Robotics
-        - Computer Science
-            - Scratch block programming
-            - 3D Printing
-    - Full Stack Web Development
-        - HTML
-        - CSS
-        - JavaScript
+Personal site for Edwin Jaquez, AI enablement and customer education lead.
+Plain HTML and CSS, served by GitHub Pages at https://ejbronze.github.io/
 
-[GitHub Page](https://ejbronze.github.io/)
-
-
-
+- `index.html`: home (hero, about, selected work, contact)
+- `resume.html`: resume page; `Edwin_Jaquez_Resume.pdf` is the download
+- `css/style.css`: all styles
