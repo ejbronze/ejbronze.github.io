@@ -46,9 +46,8 @@
 
     <!-- Hero Section -->
     <section class="hero">
-        <img src="img/media/teaching-students.jpeg" alt="Edwin teaching students" class="hero-bg-image">
-        <div class="hero-overlay"></div>
-        <div class="container">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
             <div class="hero-content">
                 <div class="hero-label">👋 Queens, NYC</div>
                 <h1>
@@ -73,6 +72,20 @@
                   <a href="#work" class="btn btn-primary">See my work</a>
                   <a href="Edwin_Jaquez_Resume.pdf" class="btn btn-secondary" download>Download resume</a>
                 </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Screens from products I've built">
+                <figure class="shot shot-back">
+                    <div class="shot-bar"><span></span><span></span><span></span></div>
+                    <img src="img/work/r26-sync.jpg" alt="R26 Sync sign-in screen" loading="eager">
+                </figure>
+                <figure class="shot shot-mid">
+                    <div class="shot-bar"><span></span><span></span><span></span></div>
+                    <img src="img/work/pikas.jpg" alt="PIKAS school cafeteria platform home page" loading="eager">
+                </figure>
+                <figure class="shot shot-front">
+                    <img src="img/work/casa-karaya-tv.jpg" alt="Casa Karaya TV welcome screen" loading="eager">
+                </figure>
             </div>
         </div>
     </section>
@@ -131,6 +144,7 @@
                 </article>
 
                 <article class="work-card reveal">
+                    <div class="work-media"><img src="img/work/pikas.jpg" alt="PIKAS home page showing the cafeteria admin and point-of-sale screens" loading="lazy"></div>
                     <div class="work-kind">Product · Built with AI coding agents</div>
                     <h3>PIKAS</h3>
                     <p>A school platform that connects families, students, cafeteria point-of-sale, and administration, with a stored-value student wallet (PIKAS Cash). Built with AI coding agents working under written engineering rules, phased releases, and acceptance tests in production.</p>
@@ -145,6 +159,7 @@
                 </article>
 
                 <article class="work-card reveal">
+                    <div class="work-media"><img src="img/work/r26-sync.jpg" alt="R26 Sync sign-in screen with English and Spanish toggle" loading="lazy"></div>
                     <div class="work-kind">Product · Built with AI coding agents</div>
                     <h3>R26 Sync</h3>
                     <p>A condo and building management app for residents and administrators. Spanish-first (es-DO) with an English toggle. Now adding a board-member layer for finances, maintenance projects, and communications.</p>
@@ -157,6 +172,7 @@
                 </article>
 
                 <article class="work-card reveal">
+                    <div class="work-media"><img src="img/work/casa-karaya-tv.jpg" alt="Casa Karaya TV welcome screen with Wi-Fi, guide, house rules and streaming apps" loading="lazy"></div>
                     <div class="work-kind">Product · Built with AI coding agents</div>
                     <h3>Casa Karaya TV</h3>
                     <p>A hotel-style welcome screen for a guest apartment, installed on Fire TV and Google TV. It greets guests by name in English and Spanish and shows Wi-Fi, time, weather, and house rules.</p>
@@ -169,6 +185,7 @@
                 </article>
 
                 <article class="work-card reveal">
+                    <div class="work-media"><img src="img/media/teaching-students.jpeg" alt="Edwin working with students at their laptops" loading="lazy"></div>
                     <div class="work-kind">Enablement program · K12 Equity Lab at Cornell Tech</div>
                     <h3>School Technology Adoption</h3>
                     <p>As Coach in Residence, I owned partner relationships with NYC public schools and built custom implementation and professional learning plans for each one.</p>
@@ -220,7 +237,7 @@
         </div>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
