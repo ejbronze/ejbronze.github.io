@@ -1404,3 +1404,125 @@ footer {
     min-height: 0;
     background: none;
 }
+
+/* About photo */
+.about-content.about-with-photo {
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: minmax(260px, 0.9fr) 1.3fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.about-photo {
+    margin: 0;
+}
+
+.about-photo img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 45% center;
+    border-radius: 20px;
+    display: block;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.about-photo figcaption {
+    margin-top: 0.75rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 860px) {
+    .about-content.about-with-photo {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .about-photo img { aspect-ratio: 4 / 3; }
+}
+
+/* Training samples */
+.samples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.sample-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-card);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.sample-card:hover,
+.sample-card:focus-visible {
+    border-color: var(--accent-primary);
+    box-shadow: 0 12px 24px rgba(234, 88, 12, 0.12);
+    transform: translateY(-2px);
+    text-decoration: none;
+    color: inherit;
+}
+
+.sample-thumb {
+    aspect-ratio: 16 / 10;
+    background: #f1efec;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.sample-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+.sample-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.sample-body h3 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.sample-body p {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+    margin-bottom: 1rem;
+}
+
+.sample-body .work-link {
+    margin-top: auto;
+}
+
+.sample-thumb.landscape {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9rem;
+}
+
+.sample-thumb.landscape img {
+    object-fit: contain;
+    height: auto;
+    max-height: 100%;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
